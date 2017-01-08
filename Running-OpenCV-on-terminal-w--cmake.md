@@ -12,7 +12,7 @@ Executable file will be made inside the build/ directory
 ***
 
 **CMakeList.txt**
-
+`
 # cmake needs this line
 cmake_minimum_required(VERSION 2.8)
 
@@ -46,3 +46,4 @@ add_executable(demo demo.cpp)
 
 # Link your application with OpenCV libraries
 target_link_libraries(demo ${OpenCV_LIBS}
+`
