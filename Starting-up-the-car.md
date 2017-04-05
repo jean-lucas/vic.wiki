@@ -1,4 +1,5 @@
-NOTE: ** Do not run the car with the command `sudo ./carCtrl 3 1 1 0.6` It will likely crash the system (due to some stuff i was doing last night). Rather just test it with `./carCtrl 1` which will just execute the image processing algorithm. **
+sudo ./car_ctrl 3 1 0.9 .8
+
 
 Connect Ethernet and power cable to car and computer
 
