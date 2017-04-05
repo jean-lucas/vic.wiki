@@ -44,3 +44,5 @@ Activate wireless network
 
 Check that wlan0 is up and get the IP address (inet addr)
 `sudo ifconfig` 
+
+Current IP address to SSH is `72.17.34.9`
