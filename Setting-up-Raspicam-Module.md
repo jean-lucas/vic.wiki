@@ -11,3 +11,8 @@ Now in our project CMake file we add the following lines
 SET("raspicam_DIR" "/usr/local/lib/cmake/")
 find_package(raspicam REQUIRED)
 ```
+
+
+links:
+https://neverbenever.wordpress.com/2015/05/18/how-to-use-pi-camera-with-opencv-for-raspberry-pi/
+https://github.com/cedricve/raspicam
