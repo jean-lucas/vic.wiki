@@ -1,0 +1,13 @@
+`wget  https://sourceforge.net/projects/raspicam/files/raspicam-0.1.6.zip`
+
+` cd raspicam && cd build`
+
+Now edit the CMakeList.txt in the OpenCV portion to contain `SET("OpenCV_DIR" "/home/pi/homescripts/opencv/build")`
+
+`cmake ..` followed by `make` followed by `sudo make install`
+
+Now in our project CMake file we add the following lines
+```
+SET("raspicam_DIR" "/usr/local/lib/cmake/")
+find_package(raspicam REQUIRED)
+```
