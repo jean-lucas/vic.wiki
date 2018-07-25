@@ -1,8 +1,16 @@
+
+
 `sudo nano /etc/wpa_suppliment/wpa_supplicant.conf`
 
+For information on setting up wpa_supplicant, see this link:  http://www.lsi.upc.edu/lclsi/Manuales/wireless/files/wpa_supplicant.conf
+
+
+The following seems to work for MacSecure:
 ```
-ctrl_interface=/var/run/wpa_supplicant
-===================================================
+ctrl_interface=DIR=/var/run/wpa_supplicant GROUP=netdev
+update_config=1
+country=CA 
+
 network={
       ssid="MacSecure"
       scan_ssid=1
@@ -13,12 +21,13 @@ network={
       identity="MacID"
       password="MacPassword"
       phase1="peapver=0"
-      MSCHAPV2"
+      phase2="auth=MSCHAPV2"
 }
 ```
 
 
 `sudo nano /etc/network/interfaces`
+
 
 ```
 auto lo inet loopback
@@ -42,7 +51,11 @@ Activate wireless network
 `sudo ifconfig wlan0 up`
 
 
+Make sure changes get applied
+`wpa_cli -i wlan0 reconfigure`
+
+
 Check that wlan0 is up and get the IP address (inet addr)
 `sudo ifconfig` 
 
-Current IP address to SSH is `72.17.34.9`
+
